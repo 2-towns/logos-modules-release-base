@@ -5,6 +5,7 @@
   "description": "Catalogue de test pour le téléchargement via Logos Storage.",
   "homepage": "https://github.com/2-towns/logos-modules-release-base",
   "indexUrl": "https://github.com/2-towns/logos-modules-release-base/releases/download/index/index.json",
+  "indexNameKey": "zE2PfUh7Dyyr36RmPAXMrZcjoxcsoPEEiyEqyxNeMBHRSHVr7q4w",
   "network": "logos.dev",
   "trustedSigners": []
 }
